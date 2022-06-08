@@ -38,7 +38,9 @@ compactmachines rooms ownedby [Player]
 ```
 
 `machblock` is useful to figure out which room a machine is tied to. Must be used in the dimension the machine block is in.
+
 `findplayer` can be used to determine which room a player is currently in.
+
 `ownedby` can be used to get a list of rooms a player owns. This will eventually change to a searchable GUI.
 
 
