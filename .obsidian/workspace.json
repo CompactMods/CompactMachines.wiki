@@ -1,0 +1,190 @@
+{
+  "main": {
+    "id": "4fe55740cd78ce7f",
+    "type": "split",
+    "children": [
+      {
+        "id": "0ad3bc6ee4fa9469",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "e436ec510e928925",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "5.2 Migration/5.1 Tunnel Graph Structure.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "af419e313f370004",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "5.2 Migration/5.1 Room File Structure.md",
+                "mode": "source",
+                "source": false
+              }
+            }
+          },
+          {
+            "id": "a6d1493b32d93513",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "5.2 Migration/5.2 Room File Structure.md",
+                "mode": "preview",
+                "source": false
+              }
+            }
+          }
+        ],
+        "currentTab": 2
+      }
+    ],
+    "direction": "vertical"
+  },
+  "left": {
+    "id": "648634b516a21cab",
+    "type": "split",
+    "children": [
+      {
+        "id": "4d4890ae90010252",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "6fadaccb00f1a353",
+            "type": "leaf",
+            "state": {
+              "type": "file-explorer",
+              "state": {
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "48e5fe7b1704e845",
+            "type": "leaf",
+            "state": {
+              "type": "search",
+              "state": {
+                "query": "",
+                "matchingCase": false,
+                "explainSearch": false,
+                "collapseAll": false,
+                "extraContext": false,
+                "sortOrder": "alphabetical"
+              }
+            }
+          },
+          {
+            "id": "01b15692b32dddab",
+            "type": "leaf",
+            "state": {
+              "type": "bookmarks",
+              "state": {}
+            }
+          }
+        ]
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "right": {
+    "id": "716272739407ce18",
+    "type": "split",
+    "children": [
+      {
+        "id": "7d857ed221c047b5",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "d11014a17c3bf22e",
+            "type": "leaf",
+            "state": {
+              "type": "backlink",
+              "state": {
+                "file": "5.2 Migration/5.2 Room File Structure.md",
+                "collapseAll": true,
+                "extraContext": false,
+                "sortOrder": "alphabetical",
+                "showSearch": false,
+                "searchQuery": "",
+                "backlinkCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "74c7389e0c3aa1df",
+            "type": "leaf",
+            "state": {
+              "type": "outgoing-link",
+              "state": {
+                "file": "5.2 Migration/5.2 Room File Structure.md",
+                "linksCollapsed": false,
+                "unlinkedCollapsed": true
+              }
+            }
+          },
+          {
+            "id": "ddc42cfead1850d3",
+            "type": "leaf",
+            "state": {
+              "type": "tag",
+              "state": {
+                "sortOrder": "frequency",
+                "useHierarchy": true
+              }
+            }
+          },
+          {
+            "id": "d0c5d1be9bbbc03c",
+            "type": "leaf",
+            "state": {
+              "type": "outline",
+              "state": {
+                "file": "5.2 Migration/5.2 Room File Structure.md"
+              }
+            }
+          }
+        ],
+        "currentTab": 3
+      }
+    ],
+    "direction": "horizontal",
+    "width": 300
+  },
+  "left-ribbon": {
+    "hiddenItems": {
+      "switcher:Open quick switcher": false,
+      "graph:Open graph view": false,
+      "canvas:Create new canvas": false,
+      "daily-notes:Open today's daily note": false,
+      "templates:Insert template": false,
+      "command-palette:Open command palette": false
+    }
+  },
+  "active": "a6d1493b32d93513",
+  "lastOpenFiles": [
+    "5.2 Migration/5.1 Room File Structure.md",
+    "5.2 Migration/5.1 Tunnel Graph Structure.md",
+    "5.2 Migration/5.2 Room File Structure.md",
+    "5.2 Migration/5.1 vs 5.2 Files.md",
+    "5.2 Migration/4.3 Room File Structure.md",
+    "5.2 Migration/5.2 Tunnel Graph Structure.md",
+    "Miniaturization-Crafting-(CM3).md",
+    "Home.md",
+    "Command-Reference.md",
+    "CM3-Curseforge-Description.md",
+    "1.18---Reregistering-Dimension.md",
+    "Technical-Details-(CM3).md",
+    "5.2 Migration"
+  ]
+}
